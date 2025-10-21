@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "Node 22",
+  "_version": "22.0.0",
+
+  "compilerOptions": {
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "strict": true,
+
+    "target": "esnext",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+
+    "rootDir": "./src",
+    "outDir": "./build",
+    "sourceMap": true,
+    "baseUrl": "./src",
+    "paths": {
+      "#settings/*": ["./settings/*"],
+      "#functions/*": ["./functions/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"],
+
+}

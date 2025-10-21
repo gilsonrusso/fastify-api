@@ -1,0 +1,11 @@
+POST   http://localhost:3000/courses
+Content-Type: application/json
+
+{
+    "title": "Curso de fastify"
+}
+
+###
+GET   http://localhost:3000/
+###
+GET   http://localhost:3000/courses/10
